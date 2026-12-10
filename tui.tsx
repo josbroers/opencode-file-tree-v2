@@ -84,10 +84,11 @@ const Rows: Component<{
           onMouseDown={(event: { button?: number } | undefined) => {
             if (event?.button === 2) return
             if (entry.isDir) props.onDir(entry)
-            else props.onFile(entry)
           }}
           onMouseUp={(event: { button?: number } | undefined) => {
             if (event?.button === 2) props.onContext(entry)
+            // on release: a dialog opened on press gets the release as a backdrop click and closes
+            else if (!entry.isDir) props.onFile(entry)
           }}
         >
           <text>
