@@ -33,11 +33,11 @@ This is a V2 CLI plugin built on `@opencode/plugin/tui`. For OpenCode V1, use th
 
 ### Option 1: from GitHub
 
-Add the repo to the `plugin` array in `~/.config/opencode/opencode.json`:
+Add the repo to the `plugins` array in `~/.config/opencode/opencode.json`:
 
 ```json
 {
-  "plugin": ["github:zemadeiran/opencode-file-tree-v2"]
+  "plugins": ["github:zemadeiran/opencode-file-tree-v2"]
 }
 ```
 
@@ -55,7 +55,7 @@ Use this when you want to edit the plugin.
    git clone https://github.com/zemadeiran/opencode-file-tree-v2 ~/.config/opencode/plugins/file-tree
    ```
 
-2. Add the absolute path of the clone to the `plugins` array in `~/.config/opencode/cli.json` (not `opencode.json`):
+2. Add the absolute path of the clone to the `plugins` array in `~/.config/opencode/cli.json`, the TUI config (not `opencode.json`):
 
    ```json
    {
